@@ -1,0 +1,8 @@
+{% extends "modules/default.html" %}
+
+{% block content %}
+<h1>Home</h1>
+{% if user.is_authenticated %}
+<h3> Welcome {{user.username}} <h3>
+{% endif %}
+{% endblock %}

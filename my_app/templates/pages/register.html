@@ -1,0 +1,14 @@
+{% extends 'modules/default.html' %}
+{% load crispy_forms_tags %}
+{% block content %}
+<h1> Register </h1>
+
+<div class="container w-50 my-5">
+<form method="POST">
+     {% csrf_token %} 
+     {{ form|crispy }}
+    {{ whatevers }}
+  <button type="submit" style="border: 1px solid red;">Submit</button>  
+</form>
+</div>
+{% endblock %} 
